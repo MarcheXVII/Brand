@@ -1,32 +1,4 @@
 <!DOCTYPE html>
-<!--
-  ===================================================================
-  MR WES-TEE — "The Tee-Shirt Dropout"
-  VERSIONE PRINCIPALE (sito statico, SENZA database/ordini).
-  Tutto in un solo file, vanilla: niente build, niente dipendenze.
-  Le immagini stanno nella cartella condivisa FOTO/.
-
-  COME E' ORGANIZZATO QUESTO FILE:
-    1) <style>  -> CSS in sezioni numerate e commentate (1..16)
-    2) <body>   -> le sezioni della pagina, in ordine, una per blocco
-    3) <script> -> funzioni in blocchi con lettera (A..I)
-
-  ------------------------------------------------------------------
-  GUIDA RAPIDA: DOVE MODIFICARE COSA
-    • Capi, prezzi, foto, frasi -> <script> blocco A) array PRODOTTI
-                                   (e' l'UNICO punto per i prodotti)
-    • Taglie disponibili        -> <script> var TAGLIE
-    • Colori del brand          -> <style> sezione 1) VARIABILI (:root)
-    • Testi delle sezioni       -> direttamente nel <body>
-    • Loading screen            -> <style> sez. 16 + <script> blocco E0)
-    • Carrello (pannello)       -> <style> sez. 17 + <script> blocco I)
-  ------------------------------------------------------------------
-  NOTA: il carrello e' un pannello laterale solo lato cliente: mostra
-  gli articoli aggiunti ma NON salva ordini (nessun database/checkout).
-  Per ordini reali + database usa la cartella ../con-database
-  (sito + server + pannello admin).
-  ===================================================================
--->
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
